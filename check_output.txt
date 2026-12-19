@@ -1,0 +1,3 @@
+no checking program for this problem
+
+Included checks: constant.txt (190-bit Arb and Acb), polygon.txt (direct numerical comparisons, not a certificate). Each reports PASS. The analytic derivation and proof of the numerical enclosure are in submission/proof.md.
